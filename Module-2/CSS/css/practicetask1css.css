@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+}
+.test{
+    background-color: yellow;
+}
+.diff{
+    /* background-color: red; */
+    color: red;
+}
+
+.second{
+    background-color: blueviolet;
+    text-align: center;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 30px;
+}
+.second ul, .second ol {
+    /* This makes the list only as wide as the longest item */
+    display: inline-block; 
+    /* This aligns the list text to the left while the box is centered */
+    text-align: left; 
+}
+
+.task5 button{
+
+    /* padding: 5px 15px; */
+    font-size: medium;
+    color: blue;
+    background-color: lime;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px grey;
+    
+    
+}
+.task5{
+    /* text-align: center; */
+    background-color: lightpink;
+    background-image: url('../images/second.jpg');
+    color: white;
+    font-size: large;
+    background-size: cover;
+    height: 1200px;
+    background-position: center;
+    margin: 40px;
+    padding-top: 1px ;
+}
+.dekho{
+    
+   
+    text-align: center;
+    background-color: lightsalmon;
+    padding: 40px;
+    /* margin-top: 20px; */
+    width: 50%;
+    margin:20px auto;
+}
