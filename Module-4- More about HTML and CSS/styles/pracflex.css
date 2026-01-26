@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main-holder{
+    text-align: center;
+}
+.card-container{
+    display: flex;
+    width: 70%;
+    border: 2px solid black;
+    border-radius: 10px;
+    gap: 20px;
+    margin: 10px auto;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: midnightblue;
+}
+.card{
+    border: 3px solid saddlebrown;
+    background-color: rgb(89, 70, 108);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 20%;
+    /* width: 300px; */
+    
+}
+.card:hover{
+    background-color: lightgreen;
+    
+}
+.card h2,h3{
+    margin-bottom: 5px;
+}
+.card img{
+    width: 50%;
+    border-radius: 50%;
+    object-fit: cover;
+}
